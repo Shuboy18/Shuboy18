@@ -80,6 +80,15 @@ My background in software development—particularly within the **Microsoft .NET
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Shuboy18&theme=tokyonight&hide_border=true&background=0d1117&ring=00ff66&fire=00ff66&currStreakLabel=00ff66" alt="GitHub Streak" />
 </p>
 
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shuboy18/Shuboy18/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Shuboy18/Shuboy18/output/github-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Shuboy18/Shuboy18/output/github-snake-dark.svg" />
+  </picture>
+</p>
+
 ---
 
 <p align="center">
