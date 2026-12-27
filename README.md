@@ -13,7 +13,7 @@
 </a>
 
 <p>
-  <strong>VAPT &amp; OffSec Enthusiast</strong> · <strong>Software Engineer</strong>
+  <strong>Penetration Testing &amp; Vulnerability Assessment Enthusiast</strong> · <strong>Software Engineer</strong>
 </p>
 
 <p>
