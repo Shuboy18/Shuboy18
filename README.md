@@ -32,9 +32,9 @@
 
 ### 🛡️ About Me
 
-I'm a **Software Engineer** with an academic background in **Information Technology** and a growing focus on **Vulnerability Assessment, Penetration Testing, and Application Security (AppSec)**.
+I'm a **Software Engineer** with an academic background in **Information Technology** and a growing focus on **Penetration Testing, and Application Security (AppSec)**.
 
-My background in software development—particularly within the **Microsoft .NET** ecosystem—helps me understand how applications are designed, developed, and maintained. I'm focused on applying that engineering perspective to test applications, identify where security weaknesses occur, and understand how they can be effectively remediated.
+My background in software development particularly within the **Microsoft .NET** ecosystem—helps me understand how applications are designed, developed, and maintained. I'm focused on applying that engineering perspective to test applications, identify where security weaknesses occur, and understand how they can be effectively remediated.
 
 > *I believe in learning through hands-on practice, understanding underlying concepts, and documenting technical findings.*
 
