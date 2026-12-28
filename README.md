@@ -77,7 +77,7 @@ My background in software development particularly within the **Microsoft .NET**
 ### 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Shuboy18&theme=tokyonight&hide_border=true&background=0d1117&ring=00ff66&fire=00ff66&currStreakLabel=00ff66" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=Shuboy18&theme=tokyonight&hide_border=true&background=0d1117&ring=00ff66&fire=00ff66&currStreakLabel=00ff66" alt="GitHub Streak" />
 </p>
 
 
